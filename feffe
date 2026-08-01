@@ -1,0 +1,47 @@
+.input{
+
+    width:240px;
+
+    height:55px;
+
+    border-radius:18px;
+
+    border:2px solid #ff8cbc;
+
+    padding:10px;
+
+    font-size:20px;
+
+    text-align:center;
+
+    outline:none;
+
+}
+
+#confirm{
+
+    width:250px;
+
+    height:70px;
+
+    background:#ff4fa8;
+
+    color:white;
+
+    font-size:24px;
+
+    border:none;
+
+    border-radius:40px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#confirm:hover{
+
+    transform:scale(1.05);
+
+}
